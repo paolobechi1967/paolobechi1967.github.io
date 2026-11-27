@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paolo Bechi | Senior Software Engineer – Automazione Industriale & Auto-ID</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card: #1e293b;
+            --text: #f8fafc;
+            --muted: #94a3b8;
+            --accent: #38bdf8;
+            --border: #334155;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container { max-width: 960px; margin: 0 auto; }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 40px 0 30px;
+            margin-bottom: 40px;
+        }
+        h1 { font-size: 2.4rem; color: #fff; margin-bottom: 8px; }
+        .subtitle { font-size: 1.2rem; color: var(--accent); font-weight: 600; margin-bottom: 16px; }
+        .bio { color: var(--muted); max-width: 780px; margin-bottom: 20px; }
+        .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+        .badge {
+            background: #0284c722;
+            border: 1px solid #0284c766;
+            color: var(--accent);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        .contact-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 0.95rem;
+            background: var(--card);
+            padding: 15px 20px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+        .contact-bar a { color: var(--accent); text-decoration: none; font-weight: 600; }
+        .contact-bar a:hover { text-decoration: underline; }
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #fff;
+            border-left: 4px solid var(--accent);
+            padding-left: 12px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 45px;
+        }
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .card h3 { color: var(--accent); font-size: 1.15rem; margin-bottom: 10px; }
+        .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 15px; }
+        .tech-tags { font-size: 0.8rem; color: #cbd5e1; font-family: monospace; background: #0f172a; padding: 8px; border-radius: 6px; }
+        .skills-box {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 24px;
+            margin-bottom: 45px;
+        }
+        .skill-row { margin-bottom: 14px; }
+        .skill-row:last-child { margin-bottom: 0; }
+        .skill-label { font-weight: 700; color: #fff; display: inline-block; width: 220px; }
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.85rem;
+            padding: 30px 0;
+            border-top: 1px solid var(--border);
+        }
+        @media (max-width: 600px) {
+            .skill-label { display: block; margin-bottom: 4px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Paolo Bechi</h1>
+            <div class="subtitle">Senior Software Engineer – Automazione Industriale, Auto-ID &amp; Acquisizione Dati</div>
+            <p class="bio">
+                Analista-programmatore senior con oltre 25 anni di esperienza nello sviluppo software PC-based e embedded per l'industria, la logistica di magazzino e i sistemi di tracciabilità. Specializzato nel dialogo diretto con l'hardware di campo tramite protocolli seriali, Socket TCP/IP, sistemi di stampa industriale e pesatura.
+            </p>
+            <div class="badges">
+                <span class="badge">C / C++ / C# .NET</span>
+                <span class="badge">Python &amp; LabVIEW</span>
+                <span class="badge">RS-232 / RS-422 / TCP-IP</span>
+                <span class="badge">ZASP Zebra Certified</span>
+                <span class="badge">Auto-ID &amp; Datalogic</span>
+                <span class="badge">Pesatura Bizerba</span>
+            </div>
+            <div class="contact-bar">
+                <span>📍 Lastra a Signa / Firenze (Remoto &amp; Trasferte Italia/Estero)</span>
+                <span>📧 <a href="mailto:paolo.bechi@gmail.com">paolo.bechi@gmail.com</a></span>
+                <span>📞 <a href="tel:+393293375914">+39 329 3375914</a></span>
+                <span>💼 Assunzione o Partita IVA</span>
+            </div>
+        </header>
+
+        <section>
+            <h2>Progetti &amp; Soluzioni Sviluppate</h2>
+            <div class="grid">
+                <div class="card">
+                    <div>
+                        <h3>Diagnostica Stampanti Zebra &amp; Manualistica Seriali</h3>
+                        <p>Suite di diagnostica evoluta per stampanti termiche industriali Zebra (gestione comandi ZPL/SGD e stato hardware) affiancata a manualistica tecnica su cablaggi, piedinature e segnali RS-232/RS-422.</p>
+                    </div>
+                    <div class="tech-tags">C++ • ZPL / Zebra Basic • RS-232 / RS-422</div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <h3>Redirect Seriale RS-232 in Emulazione Tastiera</h3>
+                        <p>Servizio software avanzato per intercettare flussi dati grezzi da bilance industriali, lettori barcode e sensori su porta COM, applicare regole di parsing e iniettarli in tempo reale in qualsiasi gestionale.</p>
+                    </div>
+                    <div class="tech-tags">C / C++ • Windows API • COM / Serial Port</div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <h3>Software Embedded per Terminali Datalogic</h3>
+                        <p>Sviluppo applicativi in C per lettori brandeggiabili e terminali portatili Datalogic (serie 8500, F734) per inventario, logistica di magazzino ed emulazione protocolli batch/real-time.</p>
+                    </div>
+                    <div class="tech-tags">ANSI C • Embedded • Datalogic / Symbol</div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <h3>Suite "Smart Garage": Gestionale, CAD Stalli &amp; Badge</h3>
+                        <p>Ecosistema completo per l'automazione di autorimesse: software gestionale anagrafiche e tariffe, modulo grafico CAD per la mappatura in tempo reale degli stalli e generazione automatica badge.</p>
+                    </div>
+                    <div class="tech-tags">.NET / VB • Grafica CAD 2D • Database SQL</div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <h3>Utility di Sistema &amp; Controllo Remoto</h3>
+                        <p>Strumenti di basso livello per Windows tra cui software di teleassistenza remota su rete TCP/IP (architettura client/server) e gestore avanzato di processi da console (porting comando ps *NIX).</p>
+                    </div>
+                    <div class="tech-tags">C++ • Socket TCP/IP • Winsock • Windows Internals</div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <h3>Acquisizione Dati Banchi Prova &amp; Linee Enterprise</h3>
+                        <p>Esperienza pluriennale su banchi prova meccanici/termodinamici (GE Oil &amp; Gas - Nuovo Pignone), pesatura industriale Bizerba e tracciabilità farmaceutica (Cofarma Toscana).</p>
+                    </div>
+                    <div class="tech-tags">.NET • LabVIEW • C • Strumentazione di Campo</div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Competenze Hardware &amp; Protocolli</h2>
+            <div class="skills-box">
+                <div class="skill-row">
+                    <span class="skill-label">Linguaggi:</span>
+                    <span>C, C++, C# (.NET), Visual Basic, Python, LabVIEW, Java (Oracle OOP), SQL</span>
+                </div>
+                <div class="skill-row">
+                    <span class="skill-label">Comunicazione &amp; Reti:</span>
+                    <span>RS-232, RS-422/485, Socket TCP/IP multithread, Winsock, Emulazione VT100/AS400</span>
+                </div>
+                <div class="skill-row">
+                    <span class="skill-label">Identificazione &amp; Stampa:</span>
+                    <span>Stampanti Zebra (Certificato ZASP), Intermec, CAB, Print &amp; Apply, Marcatori Inkjet/Laser, Lettori Datalogic/Symbol, RFID</span>
+                </div>
+                <div class="skill-row">
+                    <span class="skill-label">Campo &amp; Strumentazione:</span>
+                    <span>Bilance industriali (Bizerba), termoregolatori, sensori di temperatura/pressione, banchi prova</span>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            © 2026 Paolo Bechi – Firenze • Disponibile per collaborazioni in remoto e trasferte in Italia ed estero.
+        </footer>
+    </div>
+</body>
+</html>
